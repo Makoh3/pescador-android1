@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pescador Auto</string>
+    <string name="accessibility_description">Permite que Pescador Auto toque la pantalla por vos (hacer clic cuando pica el pez y arrastrar el dedo en el minijuego). No lee ni guarda nada.</string>
+</resources>

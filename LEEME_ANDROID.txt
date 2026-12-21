@@ -1,0 +1,38 @@
+PESCADOR AUTO PARA ANDROID  (app que corre sola en el celular, sin PC)
+
+IMPORTANTE: este paquete es el CODIGO de la app. El .apk se compila gratis en GitHub (pasos abajo).
+No pude probarla en un celular real: la primera version puede necesitar ajustes.
+
+=== A) CONSEGUIR EL APK (una sola vez, ~10 minutos) ===
+1. Crea una cuenta gratis en https://github.com y entra.
+2. Arriba a la derecha: "+" -> "New repository". Nombre: pescador-android. Dejalo "Private". "Create repository".
+3. En la pagina del repositorio nuevo, clic en "uploading an existing file".
+4. Descomprime este zip y ARRASTRA EL CONTENIDO de la carpeta (app, build.gradle.kts, settings.gradle.kts,
+   gradle.properties, etc.) a la pagina. Clic en "Commit changes".
+5. Ahora falta el archivo de compilacion (las carpetas que empiezan con punto a veces no se arrastran):
+   "Add file" -> "Create new file". En el nombre escribi exactamente:   .github/workflows/build.yml
+   (al escribir las barras se crean las carpetas). Pega adentro el contenido del archivo build.yml
+   que viene en este zip (carpeta .github/workflows). Clic en "Commit changes".
+6. Entra a la pestaña "Actions". Vas a ver "Build APK" corriendo (tarda ~5 min). Cuando tenga tilde verde,
+   clic en esa ejecucion y abajo, en "Artifacts", descarga "PescadorAuto-apk" (es un zip con app-debug.apk).
+   Si sale en rojo: abre la ejecucion, copia el error y pasamelo.
+
+=== B) INSTALAR EN EL CELULAR ===
+1. Pasa app-debug.apk al celular y abrilo. Android va a pedir permitir "instalar apps desconocidas": aceptalo.
+2. Abri "Pescador Auto".
+
+=== C) USAR ===
+1. Toca "1. Activar accesibilidad" -> busca "Pescador Auto" -> activalo.
+   Si Android lo bloquea ("ajuste restringido"): Ajustes -> Apps -> Pescador Auto -> menu de 3 puntos
+   -> "Permitir ajustes restringidos", y volve a activarlo.
+2. Pone el personaje frente al agua con la caña equipada, en Roblox (el juego en horizontal).
+3. Toca "2. Iniciar pesca" -> acepta la captura de pantalla. Se abre Roblox solo y empieza a pescar.
+4. Para parar: baja la barra de notificaciones y toca "Detener", o vuelve a la app y toca "Detener".
+
+PARA QUE FUNCIONE SOLO:
+ - Celular enchufado y con el tiempo de pantalla en el maximo (la app intenta mantener la pantalla encendida).
+ - Roblox tiene que estar al frente. No uses el celular mientras pesca.
+ - Si falla 6 veces seguidas, se detiene sola.
+
+AJUSTES (en la app): segundos de dedo apoyado al lanzar y el punto de la pantalla donde toca (X, Y de 0 a 1).
+AVISO: automatizar un juego puede violar sus reglas y causar sanciones a la cuenta.
